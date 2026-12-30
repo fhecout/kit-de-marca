@@ -1,0 +1,78 @@
+<style>
+.capa{min-height:calc(100vh - 56px);display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;padding-top:clamp(40px,7vw,100px)}
+.capa h1{width:min(52vw,760px);position:relative;z-index:1}
+.capa .cena{position:absolute;inset:auto 0 0 0;width:100%;height:auto;display:block}
+.capa .cena circle{animation:sobe 1.5s cubic-bezier(.2,.8,.2,1) both}
+@keyframes sobe{from{transform:translate(-520px,260px)}}
+.dois{display:grid;grid-template-columns:1fr 1.4fr;gap:clamp(24px,6vw,110px);align-items:start}
+@media(max-width:820px){.dois{grid-template-columns:1fr}}
+.fala{width:100%;border-collapse:collapse}.fala td,.fala th{text-align:left;padding:16px 20px 16px 0;border-top:1px solid;vertical-align:top}
+.desloca>*:nth-child(even){margin-top:clamp(0px,9vw,150px)}@media(max-width:820px){.desloca>*:nth-child(even){margin-top:0}}
+.frases p{font:var(--p-titulo) clamp(30px,5.4vw,84px)/1.05 var(--l-titulo);letter-spacing:-.025em;max-width:none;margin-bottom:.35em}
+</style>
+<section class="cap tom-principal capa" data-titulo="Abertura">
+  <h1 data-logo="nome" data-tom="principal"></h1>
+  <svg class="cena" viewBox="0 -140 1600 940" aria-hidden="true"><path d="M0 800L1600 0V800Z" fill="var(--branco)"/><circle cx="1105.6" cy="44.6" r="122" fill="none" stroke="var(--destaque)" stroke-width="76"/></svg>
+</section>
+<section class="cap tom-fundo" data-titulo="Essência">
+  <p class="grande">A Ladeira conserta bicicleta na porta de casa. Quem mora no alto do morro não precisa mais descer empurrando.</p>
+  <div class="grade g2" style="margin-top:clamp(60px,9vw,140px)">
+    <div><h3>Para quem</h3><p>Gente que usa a bicicleta para trabalhar, estudar e buscar o filho, e perde o dia quando ela quebra.</p></div>
+    <div><h3>O que ela entrega</h3><p>O dia de volta. O conserto é o meio.</p></div>
+    <div><h3>Como ela é</h3><p>Prática, mas nunca apressada. Vizinha, mas nunca enxerida. Sabida, mas nunca professoral.</p></div>
+    <div><h3>O que ela nunca é</h3><p>Loja de atleta, oficina que assusta, aplicativo sem rosto.</p></div>
+  </div>
+</section>
+<section class="cap tom-branco" data-titulo="A ideia">
+  <div class="dois"><div><h2>A roda sobe</h2><p>O símbolo tem duas peças: a rampa, que é o bairro, e a roda, que é a oficina indo até lá. A roda encosta na rampa e nunca entra nela. Só ela usa o laranja, porque é ela que se mexe.</p><p>O mesmo corte inclinado aparece no topo de cada letra do nome, e o pingo do i é a roda outra vez.</p></div><figure data-peca="construcao"></figure></div>
+</section>
+<section class="cap tom-texto" data-titulo="Voz">
+  <h2>Voz</h2>
+  <table class="fala"><tr><th>A gente fala assim</th><th>A gente não fala assim</th></tr>
+  <tr><td>"Chego aí às 15h."</td><td>"Seu atendimento foi agendado com sucesso."</td></tr>
+  <tr><td>"O pneu tem jeito. A câmara, não."</td><td>"Recomendamos a substituição do componente."</td></tr>
+  <tr><td>"Atrasei meia hora. Quer manter ou marcar outro dia?"</td><td>"Pedimos desculpas pelo inconveniente."</td></tr>
+  <tr><td>"Isso você resolve em casa, olha só."</td><td>"Procure sempre um profissional."</td></tr></table>
+</section>
+<section class="cap tom-destaque frases" data-titulo="Frases propostas">
+  <p>A gente sobe.</p><p>Bike quebrou? A gente sobe.</p><p>Você pedala. A gente sobe.</p><p>Tá pronta.</p>
+  <small>Propostas para avaliar. Nenhuma está aprovada.</small>
+</section>
+<section class="cap tom-fundo" data-titulo="Logo">
+  <h2>Logo</h2>
+  <div class="cheio"><div data-visor-logo></div></div>
+  <div class="grade g2"><figure data-peca="minimo"></figure><div><h3>Área livre</h3><p>Deixe em volta da marca um espaço igual à espessura da roda. Em bordado, carimbo e gravação, use a versão de uma cor.</p></div></div>
+  <div class="grade g4"><figure data-peca="errado-esticar"></figure><figure data-peca="errado-cor"></figure><figure data-peca="errado-roda"></figure><figure data-peca="errado-fonte"></figure></div>
+</section>
+<section class="cap tom-branco" data-titulo="Cores">
+  <h2>Cores</h2><div class="cheio"><div data-cores></div></div>
+  <p style="margin-top:28px">Proporção: Calçada 50, Mata 25, Graxa 15, Sinaleiro 10. Clique na cor para copiar.</p>
+  <h3 style="margin-top:60px">Pares que podem levar texto</h3><div data-contraste></div>
+</section>
+<section class="cap tom-fundo" data-titulo="Letra">
+  <p style="font:700 clamp(60px,19vw,330px)/.85 var(--l-titulo);letter-spacing:-.05em;max-width:none">Pedalação</p>
+  <div class="grade g2"><div><h3>Familjen Grotesk</h3><p>Título, número e frase curta. Peso 700, espaço entre letras um pouco fechado.</p></div><div><h3 style="font-family:var(--l-texto)">Figtree</h3><p>Leitura, listas e legendas. Pesos 400, 500 e 600.</p></div></div>
+</section>
+<section class="cap tom-branco" data-titulo="Grafismos">
+  <h2>Grafismos</h2><div class="grade g4"><figure data-peca="g-subida"></figure><figure data-peca="g-morros"></figure><figure data-peca="g-comboio"></figure><figure data-peca="g-rodas"></figure></div>
+</section>
+<section class="cap tom-fundo" data-titulo="Papelaria e serviço">
+  <h2>Na mão</h2>
+  <div class="grade g2"><figure data-peca="cartao-frente"></figure><figure data-peca="cartao-verso"></figure></div>
+  <div class="grade g2" style="align-items:end"><figure data-peca="etiqueta" style="max-width:380px"></figure><figure data-peca="orcamento"></figure></div>
+</section>
+<section class="cap tom-branco" data-titulo="Redes sociais">
+  <h2>Na tela</h2><div class="grade g3 desloca"><figure data-peca="post-1"></figure><figure data-peca="post-2"></figure><figure data-peca="post-3"></figure></div>
+  <div class="grade g3"><figure data-peca="story"></figure><figure data-peca="parede-celular"></figure><figure data-peca="parede-computador"></figure></div>
+</section>
+<section class="cap tom-principal" data-titulo="Na rua">
+  <h2>Na rua</h2><div class="cheio"><figure data-peca="outdoor"></figure></div>
+  <div class="grade g2"><figure data-peca="camiseta"></figure><figure data-peca="sacola"></figure></div>
+</section>
+<section class="cap tom-fundo" data-titulo="Fotografia">
+  <h2>Fotografia</h2><div class="grade g3"><div><h3>Faz</h3><p>Luz de manhã, sombra comprida, calçada de verdade. Mão suja trabalhando, de perto. A ladeira sempre aparece inclinada: não endireite o horizonte da rua.</p></div><div><h3>Evita</h3><p>Capacete de competição, pose de braço cruzado, fundo branco de estúdio, cliente apontando para o celular.</p></div><div><h3>Cenas</h3><p>A chegada na porta. A corrente na mão. A etiqueta no guidão. A pessoa saindo para o trabalho. A rua vista de cima.</p></div></div>
+</section>
+<section class="cap tom-branco" data-titulo="Arquivos">
+  <h2>Arquivos</h2><p>Os logos são os arquivos oficiais. As outras peças são propostas.</p><div data-arquivos></div>
+  <p style="margin-top:60px">Ladeira é uma empresa fictícia, criada para mostrar o que o Kit de marca entrega.</p>
+</section>

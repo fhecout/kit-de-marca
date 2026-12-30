@@ -1,0 +1,26 @@
+{
+  "nome": "Ladeira", "slug": "ladeira", "frase": "A oficina de bicicleta que sobe até você.",
+  "cores": [
+    {"id":"principal","nome":"Mata","hex":"#0E4B3B","uso":"símbolo, fundos de impacto"},
+    {"id":"destaque","nome":"Sinaleiro","hex":"#FF7A2F","uso":"só a roda e uma ação por peça"},
+    {"id":"texto","nome":"Graxa","hex":"#13201C","uso":"textos e o nome"},
+    {"id":"fundo","nome":"Calçada","hex":"#E6EBE6","uso":"fundo do dia a dia"},
+    {"id":"branco","nome":"Branco","hex":"#FFFFFF","uso":"marca sobre o verde"}
+  ],
+  "letras": {
+    "titulo": {"familia":"Familjen Grotesk","peso":700,"peso_faixa":"400 700","arquivo":"fontes/titulo.woff2"},
+    "texto": {"familia":"Figtree","peso":400,"peso_faixa":"300 900","arquivo":"fontes/texto.woff2"}
+  },
+  "logo": {
+    "simbolo": {"caixa":[0,8,120,112], "svg":"<path fill=\"{corpo}\" d=\"M0 120L120 60V120Z\"/><circle fill=\"none\" stroke=\"{detalhe}\" stroke-width=\"18\" cx=\"42.3\" cy=\"49.7\" r=\"29\"/>"},
+    "nome": {"caixa":[0,-50,594,150], "svg":"<g fill=\"{nome}\"><path d=\"M0-37L26-50V100H0Z\"/><path d=\"M114 13L140 0V100H114Z\"/><path d=\"M228-37L254-50V100H228Z\"/><path d=\"M382 13L408 0V100H382Z\"/><path d=\"M424 13L450 0V100H424Z\"/><path d=\"M568 13L594 0V100H568Z\"/></g><g fill=\"none\" stroke=\"{nome}\" stroke-width=\"26\"><circle cx=\"90\" cy=\"50\" r=\"37\"/><circle cx=\"204\" cy=\"50\" r=\"37\"/><circle cx=\"544\" cy=\"50\" r=\"37\"/><path d=\"M437 50A37 37 0 0 1 474 13H484\"/><path d=\"M355 58V50A37 37 0 1 0 346 74\"/><path d=\"M290 50H366\" stroke-width=\"17\"/></g><circle fill=\"{pingo}\" cx=\"395\" cy=\"-32\" r=\"17\"/>"},
+    "horizontal": {"escala_nome":0.62, "espaco":26, "ajuste_y":9.5},
+    "vertical": {"escala_nome":0.36, "espaco":24, "ajuste_x":0}
+  },
+  "tons": {
+    "fundo": {"corpo":"principal","detalhe":"destaque","nome":"texto","pingo":"destaque"},
+    "principal": {"corpo":"branco","detalhe":"destaque","nome":"branco","pingo":"destaque"},
+    "texto": {"corpo":"branco","detalhe":"destaque","nome":"branco","pingo":"destaque"},
+    "destaque": {"corpo":"principal","detalhe":"texto","nome":"texto","pingo":"principal"}
+  }
+}
